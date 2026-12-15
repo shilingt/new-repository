@@ -9,5 +9,6 @@ torch==2.2.2
 pytorch-tabular==1.1.0
 pytorch-lightning==2.1.4
 pytorch-tabnet==4.1.0
+setuptools<81
 tensorflow==2.16.1 
 imbalanced-learn==0.12
