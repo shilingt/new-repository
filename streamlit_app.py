@@ -18,6 +18,15 @@ st.set_page_config(
     page_icon= 'https://arcadiapittwater.com.au/wp-content/uploads/2022/07/Cardiopulmonary-day-rehabilitation.png', # This is an emoji shortcode. Could be a URL too.
 )
 
+# Research prototype banner
+st.warning(
+    """
+    **Research prototype only: Not for clinical Use**
+
+    This application is a proof-of-concept demonstration for academic research. It has not been clinically validated or approved by any regulatory body (including the Malaysia Medical device Authority)and does not replace professional clinical judgement.
+    """,
+    icon="⚠️",
+)
 # -----------------------------------------------------------------------------
 # Declare some useful functions.
 
