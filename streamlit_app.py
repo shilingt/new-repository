@@ -23,7 +23,7 @@ st.warning(
     """
     **Research prototype only: Not for clinical Use**
 
-    This application is a proof-of-concept demonstration for academic research. It has not been clinically validated or approved by any regulatory body (including the Malaysia Medical device Authority)and does not replace professional clinical judgement.
+    This application is a proof-of-concept demonstration for academic research. It has not been clinically validated or approved by any regulatory body (including the Malaysia Medical Device Authority) and does not replace professional clinical judgement.
     """,
     icon="⚠️",
 )
